@@ -7,5 +7,7 @@ This repository contains the code for (a) using the methods, and (b) replicating
 
 (b) The folder labelled "Results_Replication" contains the code and generated ensembles needed to reproduce the results and figures shown in the manuscript. This code is run using the "Main_ResultsReplication.m" file. 
 
+Note, some results files were too large to be included in GitHub, but can be made available on request. 
+
 Authors: Sarah A. Vollert, Christopher Drovandi, and Matthew P. Adams. 
 Correspondance: sarah.vollert@hdr.qut.edu.au
